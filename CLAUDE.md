@@ -176,8 +176,8 @@ The workflow (`.github/workflows/build-ics.yml`) runs hourly:
 1. Checkout code
 2. Setup Python 3.11
 3. Generate all ICS files with `--debug`
-4. Create index.html
-5. Deploy to GitHub Pages
+4. Create index.html and upload the Pages artifact (`build` job)
+5. Deploy to GitHub Pages (`deploy` job, retried once after 30s because the artifact lookup intermittently returns nothing)
 
 ## Guidelines for Changes
 
